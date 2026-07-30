@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MemoryVerse AI '26 — Digital Evidence Workspace
 
 ## Problem
@@ -46,3 +47,7 @@ Files are retained locally in the current browser using IndexedDB; there is no s
 - Relationship inference across uploaded documents.
 - Live timeline generation that links every milestone to its source document.
 - Secure cloud object storage, authentication, sharing, and reviewer-ready export.
+=======
+# digital-identity-system
+AI-powered Digital Identity System for MemoryVerse AI '26 Hackathon
+>>>>>>> beaed077b8bcec3cd234c57b61017d0174b1f884
