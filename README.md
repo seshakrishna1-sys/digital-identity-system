@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MemoryVerse AI '26 — Digital Evidence Workspace
 
 ## Problem
@@ -24,9 +23,35 @@ React 19, Vite, React Router, IndexedDB, PDF.js, Mammoth, and Tesseract.js.
 
 ## Run locally
 
+=======
+
+# Digital Identity System
+
+AI-powered Digital Identity System built for the MemoryVerse AI '26 Hackathon.
+
+## Features
+
+- Document Upload
+- AI Categorization
+- Relationship Engine
+- Digital Journey Timeline
+- Smart Search
+
+## Tech Stack
+
+- React
+- Node.js
+- Express
+- MongoDB
+
+## Run
+
+> > > > > > > 088907045f128888925eee2ef0a22fbd1c54aade
+
 ```bash
 npm install
 npm run dev
+<<<<<<< HEAD
 ```
 
 ## Quality checks
@@ -46,8 +71,8 @@ Files are retained locally in the current browser using IndexedDB; there is no s
 - LLM-assisted structured extraction with provenance and confidence signals.
 - Relationship inference across uploaded documents.
 - Live timeline generation that links every milestone to its source document.
-- Secure cloud object storage, authentication, sharing, and reviewer-ready export.
-=======
+- # Secure cloud object storage, authentication, sharing, and reviewer-ready export.
+
 # digital-identity-system
+
 AI-powered Digital Identity System for MemoryVerse AI '26 Hackathon
->>>>>>> beaed077b8bcec3cd234c57b61017d0174b1f884
