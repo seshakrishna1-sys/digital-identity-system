@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    { "id": "certificate", "label": "Python for Data Science", "subtitle": "Certification", "type": "certification", "x": 115, "y": 224, "description": "A verified credential that established your Python and analytics foundation." },
+    { "id": "skill", "label": "Python + Data Analysis", "subtitle": "Skill cluster", "type": "skill", "x": 315, "y": 116, "description": "Skills extracted from your certificate, resume, and project evidence." },
+    { "id": "project", "label": "Event Analytics Platform", "subtitle": "Project", "type": "project", "x": 510, "y": 249, "description": "A full-stack analytics project demonstrating how your skills were applied." },
+    { "id": "internship", "label": "Data Analyst Intern", "subtitle": "Internship", "type": "internship", "x": 710, "y": 130, "description": "Industry experience where you used SQL, Tableau, and analytical thinking." },
+    { "id": "career", "label": "Data & AI Career Path", "subtitle": "Career goal", "type": "career", "x": 875, "y": 257, "description": "Your emerging career direction, supported by connected learning and experience." }
+  ],
+  "edges": [
+    { "source": "certificate", "target": "skill", "label": "proves" },
+    { "source": "skill", "target": "project", "label": "applied in" },
+    { "source": "project", "target": "internship", "label": "supports" },
+    { "source": "internship", "target": "career", "label": "guides" }
+  ]
+}
